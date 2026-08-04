@@ -1,0 +1,11 @@
+SITE JÉSSICA SANTOS BEAUTY — HTML ESTÁTICO
+
+ABRIR NO COMPUTADOR
+1. Extraia o arquivo ZIP inteiro.
+2. Abra o arquivo index.html que está nesta pasta.
+3. Não mova somente o index.html: as pastas assets, mechas, unhas, curso e soltura precisam ficar juntas.
+
+PUBLICAR NO VERCEL
+Importe esta pasta inteira. O arquivo vercel.json já está incluído.
+
+A pasta foi preparada para funcionar tanto no Vercel quanto ao abrir o index.html diretamente.
